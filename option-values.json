@@ -3421,6 +3421,12 @@
     "3776": "Windows Server Datacenter Azure Edition VHDX - Build 29667.1000",
     "3777": "Windows Server LTSC Preview VHDX - 29667.1000",
     "3778": "Windows Server vNext LTSC Preview - Build 29667.1000",
-    "3779": "Microsoft Server Language and Optional Features Preview  - Build 29667.1000"
+    "3779": "Microsoft Server Language and Optional Features Preview  - Build 29667.1000",
+    "3780": "Windows ADK Insider Preview - Build 26100.9502",
+    "3781": "Windows Preinstallation Environment - Build 26100.9502",
+    "3782": "Windows ADK Insider Preview - Build 28000.3032",
+    "3783": "Windows Preinstallation Environment - Build 28000.3032",
+    "3784": "Windows ADK Insider Preview - Build 29671.1000",
+    "3785": "Windows Preinstallation Environment - Build 29671.1000"
   }
 }
