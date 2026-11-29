@@ -1,5 +1,5 @@
 ## TechBench Dump and API (Static HTML)</h2>
-This repository is intended to fetch TechBench content, including older Office downloads, Windows 7 SP1, Windows 8.1 RTM, Windows 10, Windows Server Insider/LTSC Previews, Windows 11, and Windows 10/11 Insider Previews.
+This repository is intended to fetch TechBench content, including older Office downloads, Windows 7 SP1, Windows 8.1 RTM, Windows 10, Windows Server Insider/LTSC Previews, Windows 11, and Windows 10/11 Insider Previews. The previous project (by ItsSysTime) is now abandoned due to the inactive user account.
 
 ## How this project was made
 This repository is a self-maintaining TechBench product mirror, hosted on GitHub and updates its dump multiple times daily. Thanks to GitHub Actions, the YAML workflows take care of all the work updating the repository, while you only need to copy the _tb.html_ file to a Software Download URI and overwrite the default page contents with these updated contents. That's the definition of _user-friendly_. While most, older TechBench API mirrors are:
