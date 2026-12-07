@@ -3719,6 +3719,11 @@
     "4076": "Windows ADK Insider Preview - Build 28000.3571",
     "4077": "Windows Preinstallation Environment - Build 28000.3571",
     "4078": "Windows ADK Insider Preview - Build 29712.1000",
-    "4079": "Windows Preinstallation Environment - Build 29712.1000"
+    "4079": "Windows Preinstallation Environment - Build 29712.1000",
+    "4080": "Microsoft Server Language and Optional Features Preview  - Build 29716.1001",
+    "4081": "Windows Server Datacenter Azure Edition ISO - Build 29716.1001",
+    "4082": "Windows Server LTSC Preview VHDX - 29716.1001",
+    "4083": "Windows Server vNext LTSC Preview - Build 29716.1001",
+    "4084": "Windows Server Datacenter Azure Edition VHDX - Build 29716.1001"
   }
 }
