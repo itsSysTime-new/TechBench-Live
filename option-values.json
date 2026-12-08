@@ -3724,6 +3724,26 @@
     "4081": "Windows Server Datacenter Azure Edition ISO - Build 29716.1001",
     "4082": "Windows Server LTSC Preview VHDX - 29716.1001",
     "4083": "Windows Server vNext LTSC Preview - Build 29716.1001",
-    "4084": "Windows Server Datacenter Azure Edition VHDX - Build 29716.1001"
+    "4084": "Windows Server Datacenter Azure Edition VHDX - Build 29716.1001",
+    "4085": "Windows 11 Client Insider Preview - Build 28020.3711",
+    "4086": "Windows 11 Enterprise VL Insider Preview - Build 28020.3711",
+    "4087": "Windows 11 Client ARM64 Insider Preview - Build 28020.3711",
+    "4088": "Windows 11 China Only Insider Preview - Build 28020.3711",
+    "4089": "Windows 11 Client Insider Preview - Build 28120.3722",
+    "4090": "Windows 11 Client ARM64 Insider Preview - Build 28120.3722",
+    "4091": "Windows 11 Enterprise VL Insider Preview - Build 28120.3722",
+    "4092": "Windows 11 China Only Insider Preview - Build 28120.3722",
+    "4093": "Windows 11 Enterprise VL Insider Preview - Build 29716.1001",
+    "4094": "Windows 11 China Only Insider Preview - Build 29716.1001",
+    "4095": "Windows 11 Client Insider Preview - Build 29716.1001",
+    "4096": "Windows 11 Client ARM64 Insider Preview - Build 29716.1001",
+    "4097": "Windows 11 Enterprise VL Insider Preview - Build 26220.10137",
+    "4098": "Windows 11 Client Insider Preview - Build 26220.10137",
+    "4099": "Windows 11 Client ARM64 Insider Preview - Build 26220.10137",
+    "4100": "Windows 11 China Only Insider Preview - Build 26220.10137",
+    "4101": "Windows 11 Client Insider Preview - Build 26340.10147",
+    "4102": "Windows 11 Enterprise VL Insider Preview - Build 26340.10147",
+    "4103": "Windows 11 Client ARM64 Insider Preview - Build 26340.10147",
+    "4104": "Windows 11 China Only Insider Preview - Build 26340.10147"
   }
 }
