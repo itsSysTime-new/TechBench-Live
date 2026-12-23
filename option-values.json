@@ -3766,6 +3766,10 @@
     "4123": "Windows 11 Client Insider Preview - Build 26340.10280",
     "4124": "Windows 11 Enterprise VL Insider Preview - Build 26340.10280",
     "4125": "Windows 11 Client ARM64 Insider Preview - Build 26340.10280",
-    "4126": "Windows 11 China Only Insider Preview - Build 26340.10280"
+    "4126": "Windows 11 China Only Insider Preview - Build 26340.10280",
+    "4127": "Windows 11 Enterprise VL Insider Preview - Build 28120.3816",
+    "4128": "Windows 11 Client Insider Preview - Build 28120.3816",
+    "4129": "Windows 11 Client ARM64 Insider Preview - Build 28120.3816",
+    "4130": "Windows 11 China Only Insider Preview - Build 28120.3816"
   }
 }
